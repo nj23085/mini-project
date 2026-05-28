@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Fake Review Detection Logo</title>
+  <desc id="logoDesc">Shield and review icon representing fake review detection</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" />
+
+  <path d="M128 52L188 76V126C188 166 164 196 128 212C92 196 68 166 68 126V76L128 52Z" fill="url(#shieldGrad)" />
+  <path d="M128 68L174 87V126C174 158 156 183 128 197C100 183 82 158 82 126V87L128 68Z" fill="#0F172A" opacity="0.18" />
+
+  <rect x="92" y="97" width="72" height="44" rx="8" fill="#FFFFFF" />
+  <rect x="102" y="108" width="52" height="6" rx="3" fill="#93C5FD" />
+  <rect x="102" y="121" width="34" height="6" rx="3" fill="#BFDBFE" />
+
+  <circle cx="145" cy="154" r="20" fill="#EF4444" />
+  <path d="M145 143V155" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+  <circle cx="145" cy="162" r="2.8" fill="#FFFFFF" />
+
+  <path d="M112 165L123 176L150 149" fill="none" stroke="#22C55E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
